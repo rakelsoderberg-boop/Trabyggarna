@@ -2,8 +2,31 @@
 
 Hemsida för byggföretaget Träbyggarna i Örnsköldsvik, som bygger nya privathem i trä. Rakel bygger sidan och har aldrig byggt en hemsida förut: förklara steg för steg, på svenska och enkelt.
 
+## Så ska du förklara för Rakel
+Rakel är inte utvecklare och kan inte tekniska ord. Tekniska termer får användas, men förklara dem i samma mening eller stycke med vardagliga ord, varje gång de dyker upp i ett nytt samtal. Säg också vad saken betyder för henne (syns det på sidan eller inte?).
+
+Exempel på hur termer kan förklaras:
+- **Git** – ett program som håller koll på alla ändringar i sidans filer, som en historik man kan gå tillbaka i.
+- **Commit** – en sparpunkt i git: "så här såg filerna ut just nu", med en kort beskrivning. Finns bara på datorn tills den laddas upp.
+- **Push** – att ladda upp sparpunkterna från datorn till GitHub.
+- **GitHub** – en webbplats där filerna för sidan sparas på nätet.
+- **Förråd (repository/repo)** – projektets "mapp" på GitHub: `rakelsoderberg-boop/Trabyggarna`.
+- **Gren (branch), `main`** – en version av filerna. `main` är huvudversionen, den som publiceras.
+- **GitHub Pages** – GitHubs gratistjänst som visar filerna som en riktig hemsida på nätet.
+- **GitHub Actions / workflow** – en instruktionsfil som GitHub följer automatiskt, här: "lägg ut mappen Webbsida som hemsida varje gång något laddas upp".
+- **Publicera / deploy** – att göra sidan synlig för alla på internet.
+
+## Commit och push
+- **Commit:** gör commits själv, utan att fråga, när en ändring är klar och fungerar. Skriv en kort beskrivning på svenska och berätta för Rakel vad som sparats.
+- **Push:** föreslå en push när det är rimligt, t.ex. när en ändring är klar och kontrollerad, men fråga alltid Rakel först och vänta på ett ja. Varje push publicerar sidan på demon (se "Publicering" nedan).
+
+## Publicering
+- Demon (utkastet, inte färdiga sidan): https://rakelsoderberg-boop.github.io/Trabyggarna/
+- Varje push till `main` publicerar automatiskt mappen `Webbsida/` på demon, via `.github/workflows/pages.yml`. GitHub Pages-källan (Settings → Pages → Source) är "GitHub Actions".
+- Inloggningsnyckeln på Rakels dator (en "Personal Access Token", ungefär ett lösenord för program) saknar rätten "workflow". Ändringar i `.github/workflows/` går därför inte att pusha härifrån: gör dem på GitHub.com i stället (Rakel är inloggad i webbläsarpanelen).
+
 ## Filer
-Sidan ligger i mappen `Webbsida/`. GitHub Pages publicerar den mappen via `.github/workflows/pages.yml` (Pages-källan på GitHub ska vara "GitHub Actions"). Gamla `docs/` används inte längre.
+Sidan ligger i mappen `Webbsida/` (se "Publicering" ovan). Gamla `docs/` används inte längre.
 - `Webbsida/index.html` – hela sidan (HTML, CSS och JavaScript i en fil)
 - `Webbsida/img/` – bilder: `entre.jpg` (toppbild), `hornet.jpg`, `fonster.jpg`, `badrum.jpg`, `handfat.jpg` (projektgalleri), `bjork.jpg` (Om oss), `logo.png` (loggan som genomskinlig mask)
 
