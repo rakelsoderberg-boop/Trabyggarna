@@ -7,8 +7,8 @@ Rakel är inte utvecklare och kan inte tekniska ord. Tekniska termer får använ
 
 Exempel på hur termer kan förklaras:
 - **Git** – ett program som håller koll på alla ändringar i sidans filer, som en historik man kan gå tillbaka i.
-- **Commit** – en sparpunkt i git: "så här såg filerna ut just nu", med en kort beskrivning. Finns bara på datorn tills den laddas upp.
-- **Push** – att ladda upp sparpunkterna från datorn till GitHub.
+- **Commit** – skapa en sparpunkt: "så här såg filerna ut just nu", med en kort beskrivning. Finns bara på datorn tills den laddas upp.
+- **Push** – ladda upp ändringarna i molnet (till GitHub). För den här sidan betyder det också att demon publiceras.
 - **GitHub** – en webbplats där filerna för sidan sparas på nätet.
 - **Förråd (repository/repo)** – projektets "mapp" på GitHub: `rakelsoderberg-boop/Trabyggarna`.
 - **Gren (branch), `main`** – en version av filerna. `main` är huvudversionen, den som publiceras.
